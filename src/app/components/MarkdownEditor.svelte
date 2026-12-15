@@ -810,7 +810,7 @@
             word-break: break-word;
             font-family: var(--font-family-mono, monospace);
             font-size: 13px;
-            color: var(--color-text);
+            color: #333;
             text-align: left;
             cursor: text;
         }
@@ -821,6 +821,9 @@
             padding: 1em;
             overflow-x: auto;
             cursor: pointer;
+            // Light "paper" card so the neutral-themed diagram (dark text, grey
+            // edges) stays readable against the app's dark background
+            background-color: #ffffffff;
 
             :global(svg) {
                 max-width: 100%;
@@ -829,14 +832,13 @@
         }
 
         :global(.mermaid-loading) {
-            color: var(--color-text);
-            opacity: 0.5;
+            color: #666;
             padding: 2em;
             text-align: center;
         }
 
         :global(.mermaid-error) {
-            color: #ff6b6b;
+            color: #c62828;
             padding: 2em;
             text-align: center;
         }

@@ -211,34 +211,46 @@
                     <button
                         class="toolbar-btn"
                         on:click={resetView}
-                        title="Reset view">⟲ Reset</button
+                        title="Reset view"
                     >
+                        ⟲ Reset
+                    </button>
                     <button
                         class="toolbar-btn"
                         on:click={copySvgToClipboard}
-                        title="Copy SVG to clipboard">📋 SVG</button
+                        title="Copy SVG to clipboard"
                     >
+                        📋 SVG
+                    </button>
                     <button
                         class="toolbar-btn"
                         on:click={copyPngToClipboard}
-                        title="Copy PNG to clipboard">🖼️ PNG</button
+                        title="Copy PNG to clipboard"
                     >
+                        🖼️ PNG
+                    </button>
                     <button
                         class="toolbar-btn"
                         on:click={downloadSvg}
-                        title="Download SVG file">⬇️ .svg</button
+                        title="Download SVG file"
                     >
+                        ⬇️ .svg
+                    </button>
                     <button
                         class="toolbar-btn"
                         on:click={downloadPng}
-                        title="Download PNG file">⬇️ .png</button
+                        title="Download PNG file"
                     >
+                        ⬇️ .png
+                    </button>
                     <!-- svelte-ignore a11y_no_static_element_interactions -->
                     <button
                         class="toolbar-btn close-btn"
                         on:click={closeViewer}
-                        title="Close">✕</button
+                        title="Close"
                     >
+                        ✕
+                    </button>
                 </div>
             </div>
             <div
@@ -367,6 +379,12 @@
                     transition: none;
 
                     .mermaid-svg-content {
+                        // Light "paper" card matching the inline mermaid blocks,
+                        // scales/pans with the diagram
+                        background: #ffffff;
+                        padding: 8px;
+                        border-radius: 4px;
+
                         svg {
                             display: block;
                             max-width: 90vw;
