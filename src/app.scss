@@ -100,6 +100,9 @@ body {
     font-family: var(--font-ui);
     width: 100vw !important;
     height: 100vh !important;
+    // Dark base so unpainted tiles (e.g. while the mermaid bundle parses and
+    // stalls the main thread) show dark instead of the default white
+    background-color: var(--color-background-darkest, #000);
     text-rendering: auto;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
